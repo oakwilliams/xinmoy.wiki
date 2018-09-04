@@ -8,4 +8,4 @@
     }
 }
 ```
-Define Xinmoy namespace as `Xinmoy\\` in `Xinmoy/`.
+* Define Xinmoy namespace as `Xinmoy\\` in `Xinmoy/`.
