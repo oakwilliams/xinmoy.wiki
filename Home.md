@@ -5,6 +5,7 @@
 * [2.2 Redis Client](https://github.com/oakwilliams/xinmoy/wiki/2.2-Redis-Client)
 * [2.3 CURL](https://github.com/oakwilliams/xinmoy/wiki/2.3-CURL)
 * [3. Http Server](https://github.com/oakwilliams/xinmoy/wiki/3.-Http-Server)
+* [4. Log](https://github.com/oakwilliams/xinmoy/wiki/4.-Log)
 # Xinmoy
 ![](https://github.com/oakwilliams/xinmoy/wiki/Xinmoy.jpg)
 # Prerequisites
