@@ -16,3 +16,10 @@
 composer install
 ```
 Install dependencies.
+# config.json
+```
+{
+    "timezone": "UTC"
+}
+```
+* **timezone**: timezone
